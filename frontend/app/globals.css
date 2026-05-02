@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+/* ─── CSS Custom Properties (Ek Vicharr design tokens) ──────────────────────── */
+:root {
+  /* Brand palette */
+  --color-primary: #a51c1c;
+  --color-primary-dark: #81000a;
+  --color-surface: #fff8f7;
+  --color-surface-low: #fff0ee;
+  --color-surface-variant: #f7dcd9;
+  --color-on-surface: #261816;
+  --color-on-surface-muted: #5a413e;
+  --color-outline: #8e706d;
+
+  /* Typography */
+  --font-headline: "Noto Sans Devanagari", sans-serif;
+  --font-ui: "Inter", sans-serif;
+}
+
+/* ─── Base Resets ────────────────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+}
+
+/* ─── Breaking News Ticker Animation ────────────────────────────────────────── */
+@keyframes ticker {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-ticker {
+  animation: ticker 28s linear infinite;
+}
+
+/* ─── Smooth scroll ──────────────────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ─── Selection color ────────────────────────────────────────────────────────── */
+::selection {
+  background: #ffdad6;
+  color: #261816;
+}
+
+/* ─── Line-clamp utility (graceful fallback) ─────────────────────────────────── */
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-4 {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

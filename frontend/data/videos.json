@@ -1,0 +1,32 @@
+[
+  {
+    "id": "v1",
+    "titleHi": "एक विचार — पहली कड़ी: समाज और बदलाव",
+    "titleMr": "एक विचार — पहिला भाग: समाज आणि बदल",
+    "titleEn": "Ek Vicharr — Episode 1: Society and Change",
+    "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "thumbnailUrl": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+    "featured": true,
+    "publishedAt": "2026-05-01T10:00:00.000Z"
+  },
+  {
+    "id": "v2",
+    "titleHi": "महिला सशक्तिकरण — एक संवाद",
+    "titleMr": "महिला सशक्तीकरण — एक संवाद",
+    "titleEn": "Women Empowerment — A Conversation",
+    "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "thumbnailUrl": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+    "featured": false,
+    "publishedAt": "2026-04-28T10:00:00.000Z"
+  },
+  {
+    "id": "v3",
+    "titleHi": "युवा और राजनीति — नया दृष्टिकोण",
+    "titleMr": "युवा आणि राजकारण — नवा दृष्टिकोन",
+    "titleEn": "Youth and Politics — A New Perspective",
+    "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "thumbnailUrl": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+    "featured": false,
+    "publishedAt": "2026-04-25T10:00:00.000Z"
+  }
+]
